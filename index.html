@@ -465,6 +465,14 @@
       }
 
       const items = Array.isArray(raw) ? normalizeLegacy(raw) : normalizeV2(raw);
+      // Chase & Status jako první pouze ve week 48 roku 2026.
+if (raw?.period?.year === 2026 && raw?.period?.week === 48) {
+  const firstStoryId = "chase-status-apple-music-hall-live-2026";
+
+  items.sort((a, b) =>
+    Number(b.id === firstStoryId) - Number(a.id === firstStoryId)
+  );
+}
       const period = Array.isArray(raw)
         ? (() => {
             const match = file.match(/(\d{4})-week_(\d+)/);
