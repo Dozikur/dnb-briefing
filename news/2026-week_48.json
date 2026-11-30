@@ -16,6 +16,53 @@
     "Reddit: první vlna LIR, spolucestující z Mnichova a srovnání chování publika v ROXY a na LIR."
   ],
   "sections": [
+   {
+      "id": "dnb_scene",
+      "title": "DnB scéna",
+      "items": [
+        {
+          "id": "chase-status-apple-music-hall-live-2026",
+          "published_at": "2026-11-27",
+          "event_start": "2026-11-26",
+          "event_end": "2026-11-26",
+          "title": "Chase & Status odehráli Apple Music Hall s Little Simz, Becky Hill a dalšími hosty",
+          "summary": [
+            "Chase & Status vystoupili 26. listopadu v londýnském Apple Music Hall. Následující den zveřejnili vlastní záznam s popiskem potvrzujícím živý drum & bass v novém prostoru.",
+            "Jde o uskutečněnou koncertní prezentaci s hosty, nikoli o nové oznámení alba nebo dalšího turné. Připojen je původní koncertní reel kapely."
+          ],
+          "why_it_matters": "Doložený live formát a hostující vokalisté ukazují současnou koncertní podobu významné DnB značky.",
+          "recommended_action": "Bez akce, pouze informační přehled",
+          "region": "europe",
+          "category": "dnb_scene",
+          "competitors": [],
+          "confidence": "confirmed",
+          "sources": [
+            {
+              "name": "Chase & Status – původní koncertní reel",
+              "url": "https://www.instagram.com/reel/DgPcwc-IIma/",
+              "kind": "primary"
+            },
+            {
+              "name": "Apple Music – koncert 26. listopadu",
+              "url": "https://music.apple.com/us/concerts/ce.5ddba0a2-87a3-4154-93ae-5f80723f488c",
+              "kind": "primary"
+            },
+            {
+              "name": "DnB District – hosté koncertu",
+              "url": "https://www.instagram.com/p/DgTQfIrEwUT/",
+              "kind": "secondary"
+            }
+          ],
+          "media": [
+            {
+              "type": "instagram",
+              "url": "https://www.instagram.com/reel/DgPcwc-IIma/"
+            }
+          ],
+          "tags": [
+            "drum and bass"
+          ]
+        },
     {
       "id": "competition",
       "title": "Přímá konkurence",
@@ -27,9 +74,8 @@
           "event_end": "2027-07-04",
           "title": "Rampage Open Air spustí early bird prodej 2. prosince ve 14:00",
           "summary": [
-            "Rampage oznámil 26. listopadu začátek early bird prodeje Open Air 2027: středa 2. prosince ve 14:00 CET. Festival se uskuteční 1.–4. července v belgickém Lommelu. V příspěvku není zveřejněna cena ani nový lineup.",
-            "V komentářích část publika vítá návrat, jiní se ptají na dosud nezveřejněné obsazení. Jde o reakce jednotlivců pod prodejním oznámením. Samostatný Rampage Weekend zůstává na 5.–6. března 2027 v antverpském AFAS Dome; aktuální připomínka termínu nepřináší další lineupovou vlnu.",
-            "V navazujícím oznámení 29. listopadu Rampage pro Open Air avizuje čtyři dny, více než 300 interpretů a osm stages. Tyto údaje popisují plán pořadatele; konkrétní jména v tomto příspěvku uvedena nejsou."
+            "Rampage oznámil 26. listopadu začátek early bird prodeje Open Air 2027 - středa 2. prosince ve 14:00 CET. Festival se uskuteční 1.–4. července v belgickém Lommelu. Cena startuje na €149,99 za víkendovou vstupenku.",
+            "V komentářích část publika vítá návrat, jiní se ptají na dosud nezveřejněné obsazení. V navazujícím oznámení 29. listopadu Rampage pro Open Air avizuje čtyři dny, více než 300 interpretů a osm stages."
           ],
           "why_it_matters": "Doložená aktuální změna ve festivalové nabídce a dramaturgii pro publikum Let It Roll.",
           "recommended_action": "Bez akce, pouze informační přehled",
@@ -66,6 +112,10 @@
             {
               "type": "instagram",
               "url": "https://www.instagram.com/p/DgNIW7dIhRW/"
+            },
+                {
+              "type": "image",
+              "url": "https://www.rampage.eu/content/img/1712-41400-rampage-2027-weekend-square-01-bf57c455228088cf.jpg"
             }
           ],
           "tags": [
@@ -77,10 +127,10 @@
           "published_at": "2026-11-27",
           "event_start": "2027-07-23",
           "event_end": "2027-07-25",
-          "title": "Liquicity potvrzuje Pendulum a chystá nový amsterdamský prostor",
+          "title": "Liquicity oznamuje Pendulum na letní festival a chystá akci v novém amsterdamském prostoru",
           "summary": [
-            "Liquicity oznámilo 27. listopadu Pendulum pro festival 23.–25. července 2027 v Nizozemsku. Plakát ani popisek neupřesňují, zda půjde o DJ set, nebo živou kapelu. Právě na podobu vystoupení se ptají komentující; jejich přání živého setu není potvrzením formátu.",
-            "O den dříve značka oznámila také amsterdamskou akci na 28. března 2027 v novém venue. Konkrétní prostor má odhalit následující pátek, tedy 4. prosince. Zatím otevřela registraci a upozorňuje na omezenou kapacitu bez zveřejněného počtu míst."
+            "Liquicity oznámilo 27. listopadu Pendulum pro festival letní festival, který se koná 23.–25. července 2027. Plakát ani popisek neupřesňují, zda půjde o DJ set, nebo živou kapelu. Právě na podobu vystoupení se ptají komentující; jejich přání živého setu není potvrzením formátu.",
+            "O den dříve značka oznámila také amsterdamskou akci na 28. března 2027 v nové venue. Konkrétní prostor má odhalit v pátek, tedy 4. prosince. Zatím otevřela registraci a upozorňuje na omezenou kapacitu bez zveřejněného počtu míst."
           ],
           "why_it_matters": "Doložená aktuální změna ve festivalové nabídce a dramaturgii pro publikum Let It Roll.",
           "recommended_action": "Bez akce, pouze informační přehled",
@@ -110,6 +160,10 @@
             {
               "type": "instagram",
               "url": "https://www.instagram.com/reel/DgNltjbIEh1/"
+            },
+                     {
+              "type": "image",
+              "url": "https://liquicity.com/wp-content/uploads/2025/07/LF27_Square_1000x1000.png"
             }
           ],
           "tags": [
@@ -123,9 +177,9 @@
           "event_end": "2027-04-17",
           "title": "Darkshire Inferno má kompletní lineup: Audio, Prolix, Spor a čtyřčlenné sety",
           "summary": [
-            "Darkshire zveřejnilo 23. listopadu kompletní obsazení Inferna. Akce proběhne 16. dubna 2027 v Hale 76 Nové Zbrojovky v Brně a nabídne dvě stage. Hlavními jmény jsou Audio, Prolix a Spor; GoOut uvádí čas 21:00–05:00.",
+            "Darkshire zveřejnilo 23. listopadu kompletní obsazení Inferna. Akce proběhne 16. dubna 2027 v Hale 76 Nové Zbrojovky v Brně a nabídne dvě stage. Hlavními jmény jsou Audio, Prolix a Spor.",
             "Dramaturgie staví vedle zahraničních headlinerů na domácích společných setech: A-Cray B2B Absu NTQL B2B Raido B2B Shmidoo, Cockroach B2B Karpa B2B Mind:Freqnz B2B Zigi SC a Dr.Ax B2B Kaama B2B Kaira B2B PRDK. Plakát doplňuje Balrona B2B X.Morpha, Neureala a samostatnou Eroze stage.",
-            "Přečtené komentáře reagují převážně nadšeně, často přímo od vystupujících. Objevuje se konkrétní radost ze Spora; nelze z nich vyvozovat reprezentativní návštěvnický sentiment ani tempo prodeje."
+            "Komentáře reagují převážně nadšeně, často přímo od vystupujících. Objevuje se konkrétní radost ze Spora."
           ],
           "why_it_matters": "Doložená aktuální změna ve festivalové nabídce a dramaturgii pro publikum Let It Roll.",
           "recommended_action": "Bez akce, pouze informační přehled",
@@ -167,9 +221,9 @@
           "published_at": "2026-11-24",
           "event_start": "2027-04-29",
           "event_end": "2027-05-02",
-          "title": "WAH Malta přidává Dimension, pořadatel hlásí přes 60 % prodaných vstupenek",
+          "title": "WAH Malta přidává Dimension a Andy C, pořadatel hlásí přes 60 % prodaných vstupenek",
           "summary": [
-            "Worried About Henry potvrdilo 24. listopadu Dimension pro WAH Malta 2027. Čtyřdenní festival se koná 29. dubna–2. května; oficiální web řadí Dimension k Sub Focusovi a Hybrid Minds pro vystoupení v novém prostoru Fort Manoel.",
+            "Worried About Henry potvrdilo 24. listopadu Dimension pro WAH Malta 2027. Čtyřdenní festival se koná 29. dubna–2. května. Oficiální web řadí Andy C a Dimension k Sub Focusovi a Hybrid Minds pro vystoupení v novém prostoru Fort Manoel.",
             "V následných příspěvcích z 25. a 29. listopadu pořadatel uvedl 60 %, respektive přes 60 % prodaných festivalových vstupenek. Jde o údaj pořadatele, nikoli nezávisle ověřenou návštěvnost. Oznámení z 25. listopadu hlásilo posledních 100 vstupenek druhé vlny a konec čtyřměsíčního splátkového programu 30. listopadu."
           ],
           "why_it_matters": "Doložená aktuální změna ve festivalové nabídce a dramaturgii pro publikum Let It Roll.",
@@ -207,6 +261,10 @@
             {
               "type": "instagram",
               "url": "https://www.instagram.com/p/DgIhN95x_Tt/"
+            },
+                           {
+              "type": "image",
+              "url": "https://worriedabouthenry.com/wp-content/uploads/2026/11/WAH_FORT_Headliners_4x5-FINAL-scaled.jpg"
             }
           ],
           "tags": [
@@ -221,7 +279,7 @@
           "title": "Boomtown rozšiřuje Wild Style: Sota B2B Kanine, trojice Enei–Mefjus–Simula i Liminal",
           "summary": [
             "Boomtown zveřejnil 26. listopadu první velkou vlnu pro Chapter Six: Wild Style, 11.–15. srpna 2027 v Hampshire. Z DnB a jungle programu potvrzuje Nia Archives, SHY FX, Sota B2B Kanine, Enei B2B Mefjus B2B Simula, Born On Road, Koven, A Little Sound, Venbee a 4AM KRU.",
-            "Důležitou součástí jsou autorské formáty Pola & Bryson: Liminal a Mandidextrous Presents: Lights Go Out Live. Noisia pro závěr HYDRO XL a BICEP Live pro The Lion’s Den byli oznámeni už v říjnu; jejich návrat tedy není novou listopadovou informací.",
+            "Důležitou součástí jsou autorské formáty Pola & Bryson: Liminal a Mandidextrous Presents: Lights Go Out Live. Noisia pro závěr HYDRO XL a BICEP Live pro The Lion’s Den byli oznámeni už v říjnu, jejich návrat tedy není novou listopadovou informací.",
             "Vícežánrovou první vlnu vedou The Streets, BICEP Live a Nile Rodgers & CHIC. Aktuální DnB nabídka propojuje velké společné sety s live projekty a rozšiřuje program festivalu, který začíná čtyři dny po konci Let It Roll."
           ],
           "why_it_matters": "Doložená aktuální změna ve festivalové nabídce a dramaturgii pro publikum Let It Roll.",
@@ -257,172 +315,23 @@
             {
               "type": "instagram",
               "url": "https://www.instagram.com/p/DgQQbadE9_z/"
+            },
+                                  {
+              "type": "image",
+              "url": "https://cdn.efestivals.co.uk/photos/misc_festivals/Boomtown-27.webp"
             }
           ],
           "tags": [
             "drum and bass"
           ]
         },
-        {
-          "id": "beats-for-love-winter-production-programme-2026",
-          "published_at": "2026-11-29",
-          "event_start": "2026-12-04",
-          "event_end": "2026-12-06",
-          "title": "Beats for Love Winter přidává performery, balón a samostatnou DnB scénu",
-          "summary": [
-            "První Beats for Love Winter proběhne 4.–5. prosince na brněnském výstavišti. V oznámení z 29. listopadu pořadatel představuje doprovodný program: na hlavní scéně vystoupí Aliatrix, na D&B Forge by Proud skupina Démoni CZ. Součástí mají být také lety balónem Proud Sky Experience a fotokoutek.",
-            "Páteční DnB program tvoří Elipsa, Natty Lou, NCT, Used, Control Alt DΞLΞTΞ, Metrik, Sigma, Friction, Black Sun Empire a Tanukichi. V sobotu navážou Artino, Blooom, Pola & Bryson, K Motionz, Grafix, Sub Focus, A.M.C s MC Phantomem, SOTA a Pythius B2B Forbidden Society.",
-            "Oficiální timetable řadí Sub Focuse v sobotu na 23:30–00:30 a A.M.C s MC Phantomem na 00:30–01:30. Oba večery končí hudební program ve 04:00. Jde o nadcházející akci; produkční popis je plán pořadatele, nikoli report z místa."
-          ],
-          "why_it_matters": "Ověřený příběh pro přehled festivalové konkurence, DnB scény a domácích zahraničních bookingů.",
-          "recommended_action": "Bez akce, pouze informační přehled",
-          "region": "europe",
-          "category": "competition",
-          "competitors": [
-            "Beats for Love"
-          ],
-          "confidence": "confirmed",
-          "sources": [
-            {
-              "name": "B4L Winter – oznámení doprovodného programu",
-              "url": "https://winter.b4l.cz/novinky/beats-for-love-winter-posouva-festivalovy-zazitek-na-dalsi-level/",
-              "kind": "primary"
-            },
-            {
-              "name": "B4L Winter – oficiální timetable",
-              "url": "https://winter.b4l.cz/timetable/",
-              "kind": "primary"
-            },
-            {
-              "name": "B4L Winter – datum oznámení v přehledu",
-              "url": "https://winter.b4l.cz/",
-              "kind": "primary"
-            }
-          ],
-          "media": [
-            {
-              "type": "image",
-              "url": "https://winter.b4l.cz/wp-content/uploads/2026/10/b4lwinter-flyer-final-fhd.webp"
-            }
-          ],
-          "tags": [
-            "drum and bass"
-          ]
-        }
-      ]
-    },
+       
     {
       "id": "festival_industry",
       "title": "Festivalový průmysl",
       "items": []
     },
-    {
-      "id": "dnb_scene",
-      "title": "DnB scéna",
-      "items": [
-        {
-          "id": "chase-status-apple-music-hall-live-2026",
-          "published_at": "2026-11-27",
-          "event_start": "2026-11-26",
-          "event_end": "2026-11-26",
-          "title": "Chase & Status odehráli Apple Music Hall s Little Simz, Becky Hill a dalšími hosty",
-          "summary": [
-            "Chase & Status vystoupili 26. listopadu v londýnském Apple Music Hall. Následující den zveřejnili vlastní záznam s popiskem potvrzujícím živý drum & bass v novém prostoru.",
-            "DnB District v následném přehledu zachytil hosty Little Simz, Becky Hill, D Double E a Iraha. Jde o uskutečněnou koncertní prezentaci s hosty, nikoli o nové oznámení alba nebo dalšího turné. Připojen je původní koncertní reel kapely."
-          ],
-          "why_it_matters": "Doložený live formát a hostující vokalisté ukazují současnou koncertní podobu významné DnB značky.",
-          "recommended_action": "Bez akce, pouze informační přehled",
-          "region": "europe",
-          "category": "dnb_scene",
-          "competitors": [],
-          "confidence": "confirmed",
-          "sources": [
-            {
-              "name": "Chase & Status – původní koncertní reel",
-              "url": "https://www.instagram.com/reel/DgPcwc-IIma/",
-              "kind": "primary"
-            },
-            {
-              "name": "Apple Music – koncert 26. listopadu",
-              "url": "https://music.apple.com/us/concerts/ce.5ddba0a2-87a3-4154-93ae-5f80723f488c",
-              "kind": "primary"
-            },
-            {
-              "name": "DnB District – hosté koncertu",
-              "url": "https://www.instagram.com/p/DgTQfIrEwUT/",
-              "kind": "secondary"
-            }
-          ],
-          "media": [
-            {
-              "type": "instagram",
-              "url": "https://www.instagram.com/reel/DgPcwc-IIma/"
-            }
-          ],
-          "tags": [
-            "drum and bass"
-          ]
-        },
-        {
-          "id": "skepsis-identity-second-album-crucast-2026",
-          "published_at": "2026-11-27",
-          "event_start": null,
-          "event_end": null,
-          "title": "Skepsis vydal IDENTITY. Patnáct skladeb propojuje DnB a bassline",
-          "summary": [
-            "Skepsis vydal 27. listopadu na CruCast album IDENTITY. Patnáctiskladbová deska spojuje jeho současnou drum & bassovou tvorbu s bassline a UK bass kořeny; navazuje na debut Faith In Chaos z roku 2021.",
-            "Mezi hosty jsou Riko Dan ve skladbě Lock It Off, Turno a Mila Falls v Messed Up, Grace Barton v Out Of Order, Raphaella ve Feels Like Gold a Window Kid ve Stepped Out. Konkrétní album bylo ověřeno přímo ve Spotify embedu včetně funkčního přehrávání."
-          ],
-          "why_it_matters": "Druhé album výrazného jména na pomezí drum & bassu a UK bass představuje podstatnější kariérní krok než rutinní singl.",
-          "recommended_action": "Bez akce, pouze informační přehled",
-          "region": "europe",
-          "category": "dnb_scene",
-          "competitors": [],
-          "confidence": "confirmed",
-          "sources": [
-            {
-              "name": "CruCast – oficiální album a streamovací rozcestník",
-              "url": "https://www.crucast.com/skepsis-identity",
-              "kind": "primary"
-            },
-            {
-              "name": "Apple Music – datum a počet skladeb",
-              "url": "https://music.apple.com/us/album/identity/6816045863",
-              "kind": "primary"
-            },
-            {
-              "name": "Spotify – IDENTITY",
-              "url": "https://open.spotify.com/album/2h8tXxZMjFrPuXQzAdhMHY",
-              "kind": "primary"
-            },
-            {
-              "name": "Drum & Bass UK – úplný tracklist",
-              "url": "https://drumandbassuk.com/artist/skepsis/identity-67761",
-              "kind": "secondary"
-            },
-            {
-              "name": "Laten – kontext druhého alba",
-              "url": "https://latenmusic.com/news/skepsis-identity-crucast-new-edm-music-this-week/",
-              "kind": "secondary"
-            }
-          ],
-          "media": [
-            {
-              "type": "image",
-              "url": "https://images.squarespace-cdn.com/content/v1/56a216720e4c11469b0ae88a/b14a3539-ca34-4bee-a05a-51216c8618d9/Skepsis%2B-%2BIDENTITY.jpg"
-            },
-            {
-              "type": "spotify",
-              "url": "https://open.spotify.com/album/2h8tXxZMjFrPuXQzAdhMHY"
-            }
-          ],
-          "tags": [
-            "drum and bass"
-          ]
-        }
-      ]
-    },
-    {
+              {
       "id": "cz_sk",
       "title": "Česko a Slovensko",
       "items": [
@@ -431,11 +340,11 @@
           "published_at": "2026-11-30",
           "event_start": "2026-11-30",
           "event_end": "2026-12-06",
-          "title": "Pražský výhled: Culture Shock, Fourward, Overview i rakouský liquid",
+          "title": "Výhled na víkend: Culture Shock v Epicu, Fourward a Chris.SU v Crossu, Overview ve Fuchs2 a B4L v Brně",
           "summary": [
-            "Pátek 4. prosince: v EPICu hraje britský Culture Shock, podle klubového timetable v 01:30 v noci na sobotu. Cross Club od 20:00 pořádá Drum and Bus Station s rakouskými Fourward, slovinským Smoothem a maďarskými Chris.SU a MC Fedorou.",
-            "Sobota 5. prosince: Zlomená scéna × Overview Music ve Fuchs2 od 22:00 nabídne Calyxe, Skantiu, Kyrist, Wingze a Energy; dále britskou MC Visperu a běloruskou Mudaki. Druhou stage doplní němečtí DJ Badshape a D.I.S. V Crossu zároveň proběhne Liquid Night s rakouskými Fry a M.Monsta; klub uvádí 20:00–07:00.",
-            "Brněnské zahraniční hosty 4.–5. prosince pokrývá samostatná karta Beats for Love Winter. Výhled pro 30. listopadu–6. prosince vychází z DNBe HearD, GoOut, RA a programů klubů. U pátečního Crossu se GoOut liší v čase 21:00–06:30; zde je uveden čas přímého programu klubu. Jde o dohledaný výběr, regionální kalendáře nemusí zachytit dodatečně oznámené akce."
+            "Pátek 4. prosince: v EPICu hraje britský Culture Shock. Cross Club pořádá Drum and Bus Station s rakouskými Fourward, slovinským Smoothem a maďarskými Chris.SU a MC Fedorou.",
+            "Sobota 5. prosince: Zlomená scéna × Overview Music ve Fuchs2 od 22:00 nabídne Calyxe, Skantiu, Kyrist, Wingze a Energy; dále britskou MC Visperu a běloruskou Mudaki. Druhou stage doplní němečtí DJ Badshape a D.I.S.",
+            "Brno o víekndu hostí Beats for Love Winter."
           ],
           "why_it_matters": "Týdenní výhled zahraničních DnB hostů v Česku; published_at je datum sestavení výhledu, nikoli původního oznámení všech akcí.",
           "recommended_action": "Bez akce, pouze informační přehled",
@@ -473,7 +382,7 @@
           "media": [
             {
               "type": "image",
-              "url": "https://static.wixstatic.com/media/742259_7cb0d9a2dc5645df82028e874931a9e7~mv2.jpg/v1/fill/w_980%2Ch_513%2Cal_c%2Cq_85%2Cusm_0.66_1.00_0.01%2Cenc_auto/742259_7cb0d9a2dc5645df82028e874931a9e7~mv2.jpg"
+              "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRNnFoDth4aoxBS2LXU5iFR5HPAUoiAtpaTWqC7kComDUHmavXa9eiIBPo&s=10"
             }
           ],
           "tags": [
@@ -493,10 +402,9 @@
           "event_end": null,
           "title": "První vlna LIR na Redditu: nadšení z Noisie, chvála Anaïs i výhrady k překryvu lineupů",
           "summary": [
-            "Vlákno „Let It Roll 2027 Lineup Phase 1 announced!“ vzniklo 25. listopadu v 11:26 CET. Při sběru 30. listopadu mělo 146 bodů a 37 komentářů. Přečtené reakce oceňují už první vlnu, neurofunková jména, Pirapus a Toma Finstera; několik komentujících zvlášť doporučuje Anaïs a její přechody mezi DnB a 140 BPM.",
-            "Návrat Noisie vyvolává nadšení i ironii kolem dřívějšího závěrečného koncertu. Jeden uživatel zpochybňuje odlišnost zimního a letního obsazení, další chce těžší pokračování lineupu. Jde o názory konkrétních diskutujících, nikoli o reprezentativní průzkum.",
-            "Praktické téma tvoří dotaz na vyprodání; odpověď o dostupnosti festivalu a kempu je pouze zkušeností autora, nikoli ověřeným stavem zásob. Další diskutující píše, že kvůli Noisii cestuje na zimní LIR z Kanady. Američtí přispěvatelé chválí nabídku českých DnB festivalů.",
-            "První vlně věnovalo 29. listopadu samostatný článek také EDM Identity. Oficiální LIR oznámení potvrzuje 5.–7. srpna u jezera Most a Noisii na zimní i letní edici. Externí článek a redditová reakce jsou zde spojeny do jedné karty; vlastní oznámení není vykazováno jako konkurence."
+            "Vlákno „Let It Roll 2027 Lineup Phase 1 announced!“ mělo 146 pozitivních bodů a 37 komentářů. Reakce oceňují už první vlnu, neurofunková jména, Pirapus a Toma Finstera, několik komentujících zvlášť doporučuje Anaïs a její přechody mezi DnB a 140 BPM.",
+            "Návrat Noisie vyvolává nadšení i ironii kolem dřívějšího závěrečného vystoupení. Jeden uživatel zpochybňuje odlišnost zimního a letního obsazení. Jde o názory konkrétních diskutujících, nikoli o reprezentativní průzkum.",
+            "Další diskutující píše, že kvůli Noisii cestuje na zimní LIR z Kanady. Američtí přispěvatelé chválí nabídku českých DnB festivalů."  
           ],
           "why_it_matters": "Přímá aktuální diskuse o značce LIR včetně konkrétních pochval, kritiky a praktických dotazů.",
           "recommended_action": "Bez akce, pouze informační přehled",
@@ -568,47 +476,7 @@
             "drum and bass"
           ]
         },
-        {
-          "id": "lir-roxy-crowd-comparison-kanine-reddit",
-          "published_at": "2026-11-29",
-          "event_start": null,
-          "event_end": null,
-          "title": "Debata pod Kaninem srovnává pohyb publika v ROXY a na Let It Roll",
-          "summary": [
-            "Nedělní příspěvek z 29. listopadu zachycuje Kaninův bootleg Ayla; při sběru 30. listopadu měl 26 bodů a pět komentářů. Diskuse se od hudby posunula k prostoru v ROXY: jeden návštěvník kritizuje přeplněnost, autor videa popisuje jiné zkušenosti.",
-            "V pondělním komentáři 30. listopadu v 07:45 CET autor píše, že se publikum v ROXY podle něj věnuje setu souvisleji, zatímco na LIR častěji prochází kvůli nápojům. Jde o jednotlivé srovnání, nikoli důkaz obecného chování publika. Pondělní komentář je výslovně doplněním po konci reportovacího týdne.",
-            "Další pondělní odpověď souhlasí se slušným chováním publika na jiné akci v ROXY a popisuje vlastní negativní zkušenost z EPICu. Tyto zkušenosti se týkají různých klubů a večerů; nelze je slučovat do jednoho hodnocení LIR."
-          ],
-          "why_it_matters": "Aktuální přímá zmínka LIR v diskusi o komfortu publika; datum pondělního doplnění je transparentně odděleno od nedělního vlákna.",
-          "recommended_action": "Bez akce, pouze informační přehled",
-          "region": "europe",
-          "category": "audience_sentiment",
-          "competitors": [],
-          "confidence": "probable",
-          "sources": [
-            {
-              "name": "Reddit – Kanine a celý komentářový kontext",
-              "url": "https://www.reddit.com/r/DnB/comments/1y8lwdg/kanine_dropping_bootleg_of_ayla_taucher_remix/",
-              "kind": "community"
-            },
-            {
-              "name": "Reddit – přesný komentář o LIR",
-              "url": "https://www.reddit.com/r/DnB/comments/1y8lwdg/comment/19tekphuz3oh0/",
-              "kind": "community"
-            }
-          ],
-          "media": [
-            {
-              "type": "reddit",
-              "url": "https://www.reddit.com/r/DnB/comments/1y8lwdg/kanine_dropping_bootleg_of_ayla_taucher_remix/"
-            }
-          ],
-          "tags": [
-            "drum and bass"
-          ]
-        }
-      ]
-    },
+       
     {
       "id": "strategic_releases",
       "title": "Hudební novinky",
