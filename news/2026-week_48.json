@@ -61,8 +61,10 @@
           ],
           "tags": [
             "drum and bass"
-          ]
-        },
+                ]
+        }
+      ]
+    },
     {
       "id": "competition",
       "title": "Přímá konkurence",
@@ -323,9 +325,10 @@
           ],
           "tags": [
             "drum and bass"
-          ]
-        },
-       
+              ]
+        }
+      ]
+    },
     {
       "id": "festival_industry",
       "title": "Festivalový průmysl",
@@ -475,8 +478,9 @@
           "tags": [
             "drum and bass"
           ]
-        },
-       
+        }
+      ]
+    },
     {
       "id": "strategic_releases",
       "title": "Hudební novinky",
