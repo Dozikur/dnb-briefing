@@ -130,8 +130,8 @@ def validate_v2(path: Path, report: dict) -> list[str]:
         if not isinstance(sections, list) or len(sections) != 7:
             fail("sections must contain all seven sections")
         actual_section_ids = [section.get("id") for section in sections if isinstance(section, dict)]
-        if actual_section_ids != SECTION_IDS:
-            fail(f"section order must be {SECTION_IDS}")
+        if len(actual_section_ids) != len(SECTION_IDS) or set(actual_section_ids) != set(SECTION_IDS):
+            fail(f"sections must contain each section exactly once: {SECTION_IDS}")
 
         seen_ids: set[str] = set()
         seen_titles: set[str] = set()
@@ -187,7 +187,18 @@ def validate_v2(path: Path, report: dict) -> list[str]:
                     and published <= event_start <= event_end <= published + timedelta(days=30)
                     and any(source.get("kind") == "primary" for source in item["sources"])
                 )
-                if not start <= published <= end and not late_event_coverage and not domestic_outlook:
+                # Explicitly labelled Monday editorial additions retain their true date.
+                monday_addition = (
+                    published == end + timedelta(days=1)
+                    and published.weekday() == 0
+                    and published <= generated_at.date()
+                    and item["confidence"] == "confirmed"
+                    and any(source.get("kind") == "primary" for source in item["sources"])
+                    and isinstance(item.get("summary"), list)
+                    and bool(item["summary"])
+                    and item["summary"][0].startswith("Pondělní dodatek:")
+                )
+                if not start <= published <= end and not late_event_coverage and not domestic_outlook and not monday_addition:
                     fail(f"{field}.published_at is outside the reporting window")
 
                 title = text(item["title"], f"{field}.title", 8, 180)

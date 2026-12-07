@@ -1,0 +1,399 @@
+{
+  "schema_version": 2,
+  "period": {
+    "year": 2026,
+    "week": 49,
+    "window_start": "2026-11-30",
+    "window_end": "2026-12-06",
+    "generated_at": "2026-12-07T12:06:54.648266+01:00"
+  },
+  "headline": "Rampage a Hospitality odhalují lineupy, Beats for Love potvrzuje Sub Focuse",
+  "executive_summary": [
+    "Rampage zveřejnil první jména, Hospitality kompletní lineup a Liquicity upřesnilo Pendulum DJ set i premiéru v Gashouderu.",
+    "Noisia odehrála návratový koncert; UKF zveřejnilo termíny orchestrálního turné.",
+    "Pondělní dodatek: Beats for Love potvrdilo Sub Focuse na 2. července 2027. Hlasování Bass Awards běží do 31. prosince."
+  ],
+  "sections": [
+    {
+      "id": "competition",
+      "title": "Přímá konkurence",
+      "items": [
+        {
+          "id": "rampage-open-air-2027-first-wave-december",
+          "published_at": "2026-12-02",
+          "event_start": "2027-07-01",
+          "event_end": "2027-07-04",
+          "title": "Rampage Open Air odhaluje první jména: A.M.C B2B Koven a Camo & Krooked B2B SOTA",
+          "summary": [
+            "Rampage Open Air zveřejnil 2. prosince první jména pro 1.–4. července 2027 v belgickém Lommelu. Plakát potvrzuje A.M.C B2B Koven, Andyho C, Boua, Camo & Krooked B2B SOTA, Fox Stevenson Live, Kanine a Metrik x Grafix; mimo DnB také Excision a GRiZ.",
+            "Novinkou oproti minulému týdnu je konkrétní první vlna a otevřený prodej. Další zveřejněné kombinace zahrnují Enei B2B Mefjus, Simula B2B Skantia a Pythius B2B Burr Oak. Festival se koná v Kristalparku v Lommelu."
+          ],
+          "why_it_matters": "Doložená novinka nebo praktický výhled pro týdenní přehled značky Let It Roll.",
+          "recommended_action": "Bez akce, pouze informační přehled",
+          "region": "europe",
+          "category": "competition",
+          "competitors": [
+            "Rampage Open Air"
+          ],
+          "confidence": "confirmed",
+          "sources": [
+            {
+              "name": "Rampage – původní oznámení 2. prosince",
+              "url": "https://www.instagram.com/p/DgcifG9IXDU/",
+              "kind": "primary"
+            },
+            {
+              "name": "Rampage Open Air – oficiální program",
+              "url": "https://www.rampageopenair.eu/",
+              "kind": "primary"
+            },
+            {
+              "name": "Rampage – první jména",
+              "url": "https://rampage.eu/news/open-air-2027-first-names-revealed",
+              "kind": "primary"
+            },
+            {
+              "name": "EDM Identity – zpráva z 3. prosince",
+              "url": "https://edmidentity.com/2026/12/03/rampage-open-air-2027-lineup-phase-1/",
+              "kind": "secondary"
+            }
+          ],
+          "media": [
+            {
+              "type": "instagram",
+              "url": "https://www.instagram.com/p/DgcifG9IXDU/"
+            }
+          ],
+          "tags": [
+            "drum and bass"
+          ]
+        },
+        {
+          "id": "liquicity-2027-pendulum-dj-gashouder",
+          "published_at": "2026-12-04",
+          "event_start": "2027-03-28",
+          "event_end": "2027-03-28",
+          "title": "Liquicity upřesňuje Pendulum DJ set a poprvé míří do Gashouderu",
+          "summary": [
+            "Liquicity 3. prosince v komentáři vlastního festivalového oznámení upřesnilo, že Pendulum dorazí jako DJ set. Tím řeší otázku live versus DJ, která v minulém vydání zůstávala otevřená; nejde o nové oznámení samotného jména.",
+            "Dne 4. prosince následovalo oznámení Liquicity Amsterdam: 28. března 2027 poprvé v Gashouderu, 15:00–23:00 a 18+. Pořadatel zve k registraci a prodej avizuje na následující týden; lineup této akce má být zveřejněn později."
+          ],
+          "why_it_matters": "Doložená novinka nebo praktický výhled pro týdenní přehled značky Let It Roll.",
+          "recommended_action": "Bez akce, pouze informační přehled",
+          "region": "europe",
+          "category": "competition",
+          "competitors": [
+            "Liquicity"
+          ],
+          "confidence": "confirmed",
+          "sources": [
+            {
+              "name": "Liquicity – festivalový post a vlastní komentář",
+              "url": "https://www.instagram.com/p/DgfLArLIFZU/",
+              "kind": "primary"
+            },
+            {
+              "name": "Liquicity – původní oznámení Gashouder",
+              "url": "https://www.instagram.com/reel/DgiEl0UIYdk/",
+              "kind": "primary"
+            },
+            {
+              "name": "Liquicity Amsterdam – oficiální detail",
+              "url": "https://liquicity.com/events/liquicity-amsterdam-2027/",
+              "kind": "primary"
+            }
+          ],
+          "media": [
+            {
+              "type": "instagram",
+              "url": "https://www.instagram.com/reel/DgiEl0UIYdk/"
+            }
+          ],
+          "tags": [
+            "drum and bass"
+          ]
+        },
+        {
+          "id": "hospitality-beach-2027-full-lineup",
+          "published_at": "2026-12-01",
+          "event_start": "2027-06-30",
+          "event_end": "2027-07-05",
+          "title": "Hospitality on the Beach zveřejňuje plný lineup včetně Noisie a pětihodinového Pendulum setu",
+          "summary": [
+            "Hospitality on the Beach zveřejnilo kompletní sestavu pro 30. června až 5. července 2027 v chorvatském Tisnu. Pořadatel uvádí přes 130 interpretů a pět stagí; mezi hlavní jména patří Noisia, Netsky, Camo & Krooked, Kings of the Rollers a Basslayerz. Pendulum mají pětihodinový DJ set.",
+            "Oficiální příspěvek avizuje předprodej 7. prosince v 19:00 britského času, tedy 20:00 SEČ, s úsporou £25 pro registrované. Redditové vlákno mělo při kontrole 95 bodů a 39 komentářů: objevuje se nadšení z Noisie a dlouhých setů i jednotlivé výhrady k množství neurofunku a čitelnosti plakátu. Nejde o reprezentativní průzkum."
+          ],
+          "why_it_matters": "Doložená novinka nebo praktický výhled pro týdenní přehled značky Let It Roll.",
+          "recommended_action": "Bez akce, pouze informační přehled",
+          "region": "europe",
+          "category": "competition",
+          "competitors": [
+            "Hospitality on the Beach"
+          ],
+          "confidence": "confirmed",
+          "sources": [
+            {
+              "name": "Hospitality – původní lineup a předprodej",
+              "url": "https://www.instagram.com/p/DgaqJyStmV-/",
+              "kind": "primary"
+            },
+            {
+              "name": "Hospitality on the Beach – oficiální lineup",
+              "url": "https://www.hospitalityonthebeach.com/lineup/",
+              "kind": "primary"
+            },
+            {
+              "name": "Hospitality – oficiální informace",
+              "url": "https://www.hospitalityonthebeach.com/info/",
+              "kind": "primary"
+            },
+            {
+              "name": "Reddit – reakce na lineup",
+              "url": "https://www.reddit.com/r/DnB/comments/1yad0gw/hospitality_on_the_beach_2027_lineup/",
+              "kind": "community"
+            }
+          ],
+          "media": [
+            {
+              "type": "instagram",
+              "url": "https://www.instagram.com/p/DgaqJyStmV-/"
+            }
+          ],
+          "tags": [
+            "drum and bass"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "festival_industry",
+      "title": "Festivalový průmysl",
+      "items": [
+        {
+          "id": "beats-for-love-2027-sub-focus-announcement",
+          "published_at": "2026-12-07",
+          "event_start": "2027-07-02",
+          "event_end": "2027-07-02",
+          "title": "Beats for Love potvrzuje Sub Focuse na pátek 2. července 2027",
+          "summary": [
+            "Pondělní dodatek: Beats for Love oznámilo 7. prosince návrat Sub Focuse pro ročník 2027. Britský DJ a producent vystoupí v pátek 2. července na Love by ČSOB v ostravské oblasti Dolní Vítkovice.",
+            "Oznámení potvrzuje samostatný booking Sub Focuse, nikoli celé sestavy WORSHIP. V dostupných komentářích se vedle radosti z návratu opakuje přání kompletního WORSHIP; jde o reakce jednotlivých fanoušků."
+          ],
+          "why_it_matters": "Doložená novinka nebo praktický výhled pro týdenní přehled značky Let It Roll.",
+          "recommended_action": "Bez akce, pouze informační přehled",
+          "region": "europe",
+          "category": "festival_industry",
+          "competitors": [
+            "Beats for Love"
+          ],
+          "confidence": "confirmed",
+          "sources": [
+            {
+              "name": "Beats for Love – původní oznámení Sub Focus",
+              "url": "https://www.instagram.com/p/Dgo9JFfMuq0/",
+              "kind": "primary"
+            }
+          ],
+          "media": [
+            {
+              "type": "instagram",
+              "url": "https://www.instagram.com/p/Dgo9JFfMuq0/"
+            }
+          ],
+          "tags": [
+            "Sub Focus",
+            "festivaly"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "dnb_scene",
+      "title": "DnB scéna",
+      "items": [
+        {
+          "id": "ukf-orchestrated-2027-three-city-tour",
+          "published_at": "2026-12-03",
+          "event_start": "2027-03-06",
+          "event_end": "2027-03-13",
+          "title": "UKF oslaví osmnáct let orchestrálním turné ve třech britských městech",
+          "summary": [
+            "UKF Orchestrated přenese drum & bass a dubstep do orchestrálního koncertu: 6. března 2027 O2 Academy Brixton v Londýně, 11. března The Prospect Building v Bristolu a 13. března O2 Victoria Warehouse v Manchesteru. Oficiální pořadatel RG Live potvrzuje všechna tři města.",
+            "Projekt propojí smyčce, žestě a elektroniku. Tiskové oznámení z 3. prosince uvádí orchestr s více než třiceti hudebníky a spolupráci AEI Music Group, RG Live a Sony Music Entertainment. Veřejný prodej začíná 9. prosince; londýnský Ticketmaster uvádí 10:00 GMT, tedy 11:00 SEČ."
+          ],
+          "why_it_matters": "Doložená novinka nebo praktický výhled pro týdenní přehled značky Let It Roll.",
+          "recommended_action": "Bez akce, pouze informační přehled",
+          "region": "europe",
+          "category": "dnb_scene",
+          "competitors": [],
+          "confidence": "confirmed",
+          "sources": [
+            {
+              "name": "RG Live – oficiální UKF Orchestrated",
+              "url": "https://www.rg.live/events/ukf-orchestrated",
+              "kind": "primary"
+            },
+            {
+              "name": "UKF – oficiální koncertní program",
+              "url": "https://ukf.com/raves/",
+              "kind": "primary"
+            },
+            {
+              "name": "Ticketmaster – Londýn a harmonogram prodeje",
+              "url": "https://www.ticketmaster.co.uk/event/3E006579F47E922E",
+              "kind": "primary"
+            },
+            {
+              "name": "BroadwayWorld – tiskové oznámení 3. prosince",
+              "url": "https://www.broadwayworld.com/bwwmusic/article/UKF-Orchestrated-to-Bring-Drum-Bass-and-Dubstep-Classics-to-Orchestra-in-UK-Tour-20261203",
+              "kind": "secondary"
+            },
+            {
+              "name": "UKF – původní oznámení termínů",
+              "url": "https://www.instagram.com/p/Dge23mstno6/",
+              "kind": "primary"
+            }
+          ],
+          "media": [
+            {
+              "type": "instagram",
+              "url": "https://www.instagram.com/p/Dge23mstno6/"
+            }
+          ],
+          "tags": [
+            "drum and bass"
+          ]
+        },
+        {
+          "id": "noisia-melkweg-first-return-show-december",
+          "published_at": "2026-12-05",
+          "event_start": "2026-12-04",
+          "event_end": "2026-12-05",
+          "title": "Noisia odehrála návratový koncert v Melkwegu; fanoušci sdílejí první záběry",
+          "summary": [
+            "Návrat Noisie už není jen zářijovým oznámením. Na Redditu se 5. prosince objevil původní více než dvouminutový klip z prvního koncertu po pauze v amsterdamském Melkwegu 4. prosince. Oficiální web potvrzuje návratové termíny 4. a 5. prosince.",
+            "Vlákno mělo při kontrole 614 bodů a 114 komentářů. V dostupné diskusi převažuje nadšení z návratu, produkce a zvuku; řeší se také telefony v publiku. Autor upozorňuje, že výběr úvodu a závěru nereprezentuje celou noc. Domněnky komentujících o nevydaných skladbách nelze považovat za potvrzené releasy."
+          ],
+          "why_it_matters": "Doložená novinka nebo praktický výhled pro týdenní přehled značky Let It Roll.",
+          "recommended_action": "Bez akce, pouze informační přehled",
+          "region": "europe",
+          "category": "dnb_scene",
+          "competitors": [],
+          "confidence": "confirmed",
+          "sources": [
+            {
+              "name": "Noisia – oficiální návratové termíny",
+              "url": "https://www.noisia.nl/",
+              "kind": "primary"
+            },
+            {
+              "name": "Reddit – původní video a komentáře",
+              "url": "https://www.reddit.com/r/DnB/comments/1ydaim1/noisia_first_show_after_hiatus_melkweg_04122026/",
+              "kind": "community"
+            }
+          ],
+          "media": [
+            {
+              "type": "reddit",
+              "url": "https://www.reddit.com/r/DnB/comments/1ydaim1/noisia_first_show_after_hiatus_melkweg_04122026/"
+            }
+          ],
+          "tags": [
+            "drum and bass"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "cz_sk",
+      "title": "Česko a Slovensko",
+      "items": []
+    },
+    {
+      "id": "audience_sentiment",
+      "title": "Dění na domácí scéně",
+      "items": [
+        {
+          "id": "bass-awards-2026-voting-open",
+          "published_at": "2026-12-01",
+          "event_start": null,
+          "event_end": null,
+          "title": "Bass Awards 2026 spustilo hlasování; potrvá do 31. prosince",
+          "summary": [
+            "Bass Awards spustilo hlasování pro ročník 2026. Společný příspěvek Aleše Portla a bassawards.cz oznámil start 1. prosince; oficiální web potvrzuje, že hlasování právě probíhá.",
+            "Hlasovat lze na bassawards.cz do 31. prosince 2026 ve 20:00. Anketa Czech & Slovak Dance Music Awards pokrývá českou a slovenskou taneční scénu a jejím vyhlašovatelem je Bass Portal."
+          ],
+          "why_it_matters": "Aktuální celoscénová anketa relevantní pro českou a slovenskou taneční scénu.",
+          "recommended_action": "Bez akce, pouze informační přehled",
+          "region": "cz_sk",
+          "category": "audience_sentiment",
+          "competitors": [],
+          "confidence": "confirmed",
+          "sources": [
+            {
+              "name": "Bass Awards – hlasování a uzávěrka",
+              "url": "https://bassawards.cz/",
+              "kind": "primary"
+            },
+            {
+              "name": "Bass Awards / Aleš Portl – oznámení spuštění",
+              "url": "https://www.instagram.com/p/Dgah4_TtliZ/",
+              "kind": "primary"
+            }
+          ],
+          "media": [
+            {
+              "type": "instagram",
+              "url": "https://www.instagram.com/p/Dgah4_TtliZ/"
+            }
+          ],
+          "tags": [
+            "Bass Awards",
+            "hlasování"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "strategic_releases",
+      "title": "Hudební novinky",
+      "items": []
+    },
+    {
+      "id": "lir_actions",
+      "title": "Interní kroky LIR",
+      "items": []
+    }
+  ],
+  "sources_scanned": [
+    "Rampage: web, Weekend/Open Air, ticketing a původní IG první vlna2.12.; plakát vizuálně a komentáře přečteny.",
+    "Liquicity: web/eventy/ticketing, IG3.–4.12. a oficiální komentář Pendulum DJ; Gashouder potvrzen.",
+    "Darkshire: web/tickets a IG30.11.,2.12.,4.12.; merch a reminder, bez nového ověřeného lineupového příběhu.",
+    "WAH/Malta: oficiální weby a IG3.12.; recap a přes60% prodeje, bez nové ověřené lineupové vlny.",
+    "Otherways: oficiální web; DnB Allstars: kalendář a Black Friday; bez zařazení opakovaných témat.",
+    "Beats for Love: datované oznámení Aloka30.11.; Hospitality: web a původní IG1.12. včetně předprodeje.",
+    "SUNANDBASS: web a labelový katalog; Outlook/Origins web nedostupný, neznamená absenci oznámení.",
+    "UKF READ/RAVE, RG Live a Ticketmaster; původní IG3.12. potvrzuje tři města a termíny.",
+    "Drum & Bass UK: news a UKF výsledek; Kmag, LoveThatBass a We Are Studio: přehledy přečteny.",
+    "EDM Identity: Rampage a Boxplot; DJ Mag starší přehled, Mixmag open nedostupný.",
+    "RA News jen obal; Beatportal aktuální přehled; Data Transmission: starší DT DNB cache a Hospitality článek.",
+    "Critical, Metalheadz, Shogun, Hospital,1985 a VISION: oficiální katalogy/přehledy čteny.",
+    "The North Quarter, Sofa Sound a SUNANDBASS Recordings: Bandcamp přehledy; Dispatch nedostupný.",
+    "UKF/Pilot: původní společné IG vydání Boxplot4.12.; Bandcamp album; Spotify playback neověřen.",
+    "CZ/SK: DNBe HearD, Cross, GoOut, Smsticket a Sway; Hoofbeats IG a booking; Neurologie původní IG.",
+    "Musicserver a Hoofbeats web čitelné; Rave.cz nedostupný. DNB CZ EVENTS nebyl použit ani kontrolován.",
+    "ROXY/EPIC program čten; Fabric doplněn původním Hoofbeats IG. Přímý Facebook odmítnut origin politikou.",
+    "Reddit r/DnB: hot + top/week i New po změně oprávnění přečteny v připojeném Chrome.",
+    "Reddit: LIR globálně i r/DnB, subreddit a komentáře prověřeny; nové Rigside a Kanine reakce zařazeny.",
+    "Reddit: Noisia614/114, Hospitality95/39, Kanine42/11, Rigside0/0 při sběru7.12.; rozsah v auditu.",
+    "Instagram DnB District, DnB Universe a Chase & Status přímo přečteny; původní účty doplněny.",
+    "Reddit r/electronicmusic a LIR komunita zkontrolovány; staré příspěvky nezařazeny jako nové.",
+    "X a YouTube: přímý browser přístup7.12. výslovně odmítnut origin politikou; nepokračováno obcházením.",
+    "Python collector0/45 Errno13; následný webtool a Chrome úspěšné. Chyba není globální nedostupnost webu.",
+    "Média: původní IG/Reddit příspěvky načteny; embedy v místním rendereru nelze v tomto prostředí ověřit.",
+    "Domácí výhled: pět doložených akcí; úplnost CZ/SK nelze garantovat při nedostupných lokálních kanálech.",
+    "Redakční výběr7.12.: lokální akce bez velkého zahraničního headlinera a položky12–14 vyřazeny uživatelem.",
+    "Sub Focus: původní IG7.12.08:03Z, pátek2.7.2027; výslovně schválený pondělní dodatek mimo týdenní okno.",
+    "Bass Awards: původní IG1.12.17:39Z a web potvrzují spuštění a konec31.12.2026 ve20:00."
+  ]
+}
